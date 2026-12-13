@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Chemistry Calculator/Chemistry Calculator.vdproj" Type="Installer">
+    <Build />
+  </Project>
+  <Project Path="Chemistry1/Chemistry1.vcxproj" />
+</Solution>
